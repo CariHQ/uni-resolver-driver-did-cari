@@ -1,0 +1,19 @@
+{
+  "name": "uni-resolver-driver-did-cari",
+  "version": "1.0.0",
+  "description": "Universal Resolver driver for the did:cari: DID method",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.11.5"
+  },
+  "license": "Apache-2.0"
+}
